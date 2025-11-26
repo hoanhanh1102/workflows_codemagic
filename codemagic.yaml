@@ -72,11 +72,12 @@ workflows:
 
           cp -R "$APP_PATH" "$IPA_DIR/Payload/"
 
-          (cd "$IPA_DIR" && zip -qry bdpos_smart.ipa Payload)
+          (cd "$IPA_DIR" && zip -qry final_app.ipa Payload)
 
           rm -rf "$IPA_DIR/Payload"
 
-          echo "--- IPA TẠO TẠI: $IPA_DIR/bdpos_smart.ipa ---"
+          echo "--- IPA TẠO TẠI: $IPA_DIR/final_app.ipa ---"
 
     artifacts:
-      - build/**/bdpos_smart.ipa
+      - build/**/final_app.ipa
+
